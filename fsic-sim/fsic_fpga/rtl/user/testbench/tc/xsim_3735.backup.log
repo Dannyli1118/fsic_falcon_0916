@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:47:01 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Tue Sep 16 07:05:54 2025
+# Process ID: 3735
+# Current directory: /home/ubuntu/fsic_falcon_0916/fsic_falcon/fsic-sim/fsic_fpga/rtl/user/testbench/tc
+# Command line: xsim -mode tcl -source {xsim.dir/tb_fsic_xelab/xsim_script.tcl}
+# Log file: /home/ubuntu/fsic_falcon_0916/fsic_falcon/fsic-sim/fsic_fpga/rtl/user/testbench/tc/xsim.log
+# Journal file: /home/ubuntu/fsic_falcon_0916/fsic_falcon/fsic-sim/fsic_fpga/rtl/user/testbench/tc/xsim.jou
+# Running On: ubuntu2004, OS: Linux, CPU Frequency: 2803.092 MHz, CPU Physical cores: 2, Host memory: 10425 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_fsic_xelab/xsim_script.tcl
+# xsim {tb_fsic_xelab} -autoloadwcfg -tclbatch {log_wave.tcl}
+Time resolution is 1 ps
+source log_wave.tcl
+## log_wave -quiet -verbose -recursive *
+## run all
+Start reading twiddle, input, golden file
+Finish reading twiddle, input, golden file
+Start testing fiFFNTT
+                 140=> soc POR Assert
+                 140=> fpga POR Assert
+                 140=> fpga reset Assert
+                 180=> soc POR De-Assert
+                 180=> fpga POR De-Assert
+                 220=> fpga reset De-Assert
+                 285=> fpga_as_to_is_init done
+                 325=> fpga_cfg_write : fpga_axi_awaddr=0000, fpga_axi_awvalid=1, fpga_axi_awready=1, fpga_axi_wdata=00000001, axi_wstrb=1, fpga_axi_wvalid=1, fpga_axi_wready=1
+                 525=> soc_is_cfg_write : wbs_adr=30003000, wbs_sel=0001, wbs_wdata=00000001
+                 965=> fpga_cfg_write : fpga_axi_awaddr=0000, fpga_axi_awvalid=1, fpga_axi_awready=1, fpga_axi_wdata=00000003, axi_wstrb=1, fpga_axi_wvalid=1, fpga_axi_wready=1
+                1125=> soc_is_cfg_write : wbs_adr=30003000, wbs_sel=0001, wbs_wdata=00000003
+finish fsic_system initializing
+finish mailbox initializing, wait to check whether 32'h3A3A3A3A is written into mailbox
+finish sending coef
